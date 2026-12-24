@@ -1,15 +1,9 @@
 {
-  "name": "project",
-  "dependencies": {},
-  "devDependencies": {
-    "webpack": "^2.0",
-    "babel-core": "^6.0",
-    "babel-loader": "^7.0",
-    "babel-preset-env": "*",
-    "babel-preset-react": "*"
-  },
+  "name": "color-tool",
+  "private": true,
   "scripts": {
-    "build": "webpack",
-    "watch": "webpack -w"
+    "test": "node --test colors.test.js",
+    "build": "node --check colors.js && node --check index.js",
+    "start": "node serve.js"
   }
 }
